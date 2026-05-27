@@ -75,7 +75,11 @@ export default function HomePage() {
       <section className="py-20">
         <div className="container-shell grid gap-10 lg:grid-cols-2 lg:items-center">
           <AnimatedContainer>
-            <div className="placeholder-photo min-h-[420px] rounded-xl shadow-soft" />
+            <img
+              src="/images/familia-mashiramo.jpg"
+              alt="Mascotas usando accesorios Mashiramo"
+              className="min-h-[420px] w-full rounded-xl object-cover shadow-soft"
+            />
           </AnimatedContainer>
           <AnimatedContainer delay={0.1}>
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-primary">Marca con intención</p>
