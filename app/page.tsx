@@ -3,10 +3,10 @@ import { AnimatedContainer } from "@/components/AnimatedContainer";
 import { ButtonLink } from "@/components/ButtonLink";
 import { CTASection } from "@/components/CTASection";
 import { HeroSection } from "@/components/HeroSection";
-import { ProductGrid } from "@/components/ProductGrid";
 import { SectionTitle } from "@/components/SectionTitle";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { homeGalleryImages } from "@/data/products";
+import AppleCardsCarouselDemo from "@/components/apple-cards-carousel-demo";
 
 const benefits = [
   { icon: Palette, label: "Diseños personalizados" },
@@ -39,7 +39,7 @@ export default function HomePage() {
             title="Accesorios protagonistas para mascotas con personalidad."
             text="Elige entre productos hechos para verse bien, sentirse cómodos y adaptarse al estilo de cada mascota."
           />
-          <ProductGrid />
+          <AppleCardsCarouselDemo />
           <p className="mt-5 text-center text-xs font-medium text-muted-foreground">
             *El precio puede variar dependiendo de la talla de tu mascota.
           </p>
