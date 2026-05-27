@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import type { AnchorHTMLAttributes, ReactNode } from "react";
+import { MagneticButton } from "@/components/ui/magnetic-button";
 import { cn } from "@/lib/utils";
 
 type ButtonLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
@@ -26,15 +29,19 @@ export function ButtonLink({
 
   if (href.startsWith("http") || href.startsWith("#")) {
     return (
-      <a href={href} className={classes} {...props}>
-        {children}
-      </a>
+      <MagneticButton className="w-full sm:w-auto">
+        <a href={href} className={classes} {...props}>
+          {children}
+        </a>
+      </MagneticButton>
     );
   }
 
   return (
-    <Link href={href} className={classes} {...props}>
-      {children}
-    </Link>
+    <MagneticButton className="w-full sm:w-auto">
+      <Link href={href} className={classes} {...props}>
+        {children}
+      </Link>
+    </MagneticButton>
   );
 }
